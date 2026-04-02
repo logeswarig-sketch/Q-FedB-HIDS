@@ -1,0 +1,7 @@
+Python 3.8+
+NumPy
+Pandas
+Scikit-learn
+TensorFlow / PyTorch
+NetworkX (for GNN)
+Matplotlib
